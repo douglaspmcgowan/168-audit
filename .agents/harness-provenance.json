@@ -4,7 +4,7 @@
   "files": [
     {
       "path": "AGENTS.md",
-      "sha256": "90ef29284a01438bcb1c8861d8476a7980cb073735f913f4867564cc8fa67bab"
+      "sha256": "6cd08847c4b4aef647d554601c24280d0688a8cbfbd35e1d9ffb8642ade84c9c"
     },
     {
       "path": "CLAUDE.md",
@@ -16,11 +16,19 @@
     },
     {
       "path": "DESIGN.md",
-      "sha256": "1e07bd72b62f23157dd9e709de477eeb3bc477ff9b25ba11c7643bddeda863f0"
+      "sha256": "c4a381788d5e683134694be1157ff7f6b7515d1d3a6a3ea89c0053c5f3009a30"
     },
     {
-      "path": "MAP.md",
-      "sha256": "b54ecb8553d3e54c0c7a1d0e105cf016ecaf9052977d9ab34d8903f26a56916c"
+      "path": "TASK.md",
+      "sha256": "7284271fa0462f73f50709016100269ad532bc531d3084e90cfd6f1c33f3f796"
+    },
+    {
+      "path": "LOG.md",
+      "sha256": "c184901739786f97a8d6e432872b9428a4bc5c3b7945035d2aed07be4faa4db8"
+    },
+    {
+      "path": "BACKBURNER.md",
+      "sha256": "cc6a0842956c219e540a0d3d4bb8a858d86cc3ad12b631a75477d1b2729d05e4"
     },
     {
       "path": "MEMORY.md",
@@ -28,7 +36,7 @@
     },
     {
       "path": "skills-manifest.json",
-      "sha256": "1fdaada59e9e558f81199e56df3e5da6d92d4feee1efb3ad450845cc4d693d0c"
+      "sha256": "155bb430c80d57132d96fda05a01274a1dbeed728666c1e2bc750b04a4ef3b4c"
     },
     {
       "path": "data-manifest.yaml",
@@ -40,7 +48,7 @@
     },
     {
       "path": "secret-manifest.md",
-      "sha256": "ceeaf3ccf4639d0b91ac18f579c18af4177e248197f7240201c4986d02583351"
+      "sha256": "f6b82cf9e4e7b7e8a1a7f7ad989e645dd609b8bfe6fd1d87111042fbe0247c9e"
     },
     {
       "path": ".env.example",
